@@ -1,0 +1,52 @@
+[
+  {
+    "uid": "ec83f28da15fd8b6@ff-usd-calendar",
+    "title": "🟠 Treasury Sec Bessent Speaks",
+    "start": "2026-12-08T14:30:00+00:00"
+  },
+  {
+    "uid": "bcea612477537509@ff-usd-calendar",
+    "title": "🔴 Federal Funds Rate",
+    "start": "2026-12-09T19:00:00+00:00"
+  },
+  {
+    "uid": "316e431d40824e0e@ff-usd-calendar",
+    "title": "🔴 FOMC Economic Projections",
+    "start": "2026-12-09T19:00:00+00:00"
+  },
+  {
+    "uid": "3ab6eac788925880@ff-usd-calendar",
+    "title": "🔴 FOMC Statement",
+    "start": "2026-12-09T19:00:00+00:00"
+  },
+  {
+    "uid": "99ab556670fa6ce5@ff-usd-calendar",
+    "title": "🔴 FOMC Press Conference",
+    "start": "2026-12-09T19:30:00+00:00"
+  },
+  {
+    "uid": "144a6d1732086a79@ff-usd-calendar",
+    "title": "🔴 Core CPI m/m",
+    "start": "2026-12-10T13:30:00+00:00"
+  },
+  {
+    "uid": "eaa320affb9dc3d5@ff-usd-calendar",
+    "title": "🔴 Core CPI y/y",
+    "start": "2026-12-10T13:30:00+00:00"
+  },
+  {
+    "uid": "982ff956c082f550@ff-usd-calendar",
+    "title": "🔴 CPI m/m",
+    "start": "2026-12-10T13:30:00+00:00"
+  },
+  {
+    "uid": "8d2e31bc62cc7be9@ff-usd-calendar",
+    "title": "🔴 CPI y/y",
+    "start": "2026-12-10T13:30:00+00:00"
+  },
+  {
+    "uid": "7d57b5dc2d8d9a6b@ff-usd-calendar",
+    "title": "🟠 FOMC Member Waller Speaks",
+    "start": "2026-12-11T19:00:00+00:00"
+  }
+]
