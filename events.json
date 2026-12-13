@@ -48,5 +48,40 @@
     "uid": "7d57b5dc2d8d9a6b@ff-usd-calendar",
     "title": "🟠 FOMC Member Waller Speaks",
     "start": "2026-12-11T19:00:00+00:00"
+  },
+  {
+    "uid": "db139b43c764206a@ff-usd-calendar",
+    "title": "🔴 Core PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00"
+  },
+  {
+    "uid": "7abe68ccb30f5636@ff-usd-calendar",
+    "title": "🔴 PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00"
+  },
+  {
+    "uid": "1c3f711f131c8424@ff-usd-calendar",
+    "title": "🔴 Core Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00"
+  },
+  {
+    "uid": "ed711e7a275ee690@ff-usd-calendar",
+    "title": "🔴 Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00"
+  },
+  {
+    "uid": "634cfd19fe12eb32@ff-usd-calendar",
+    "title": "🟠 Philly Fed Manufacturing Index",
+    "start": "2026-12-17T13:30:00+00:00"
+  },
+  {
+    "uid": "cbc3ad8bd45fa2d6@ff-usd-calendar",
+    "title": "🟠 Revised UoM Consumer Sentiment",
+    "start": "2026-12-18T15:00:00+00:00"
+  },
+  {
+    "uid": "3ba4a879fa1c9138@ff-usd-calendar",
+    "title": "🟠 Revised UoM Inflation Expectations",
+    "start": "2026-12-18T15:00:00+00:00"
   }
 ]
