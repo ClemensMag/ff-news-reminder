@@ -103,5 +103,10 @@
     "uid": "8ca940474646049e@ff-usd-calendar",
     "title": "🟠 Final GDP Price Index q/q",
     "start": "2026-12-23T13:30:00+00:00"
+  },
+  {
+    "uid": "00416625186ed9ca@ff-usd-calendar",
+    "title": "🔴 FOMC Meeting Minutes",
+    "start": "2026-12-30T19:00:00+00:00"
   }
 ]
