@@ -113,5 +113,10 @@
     "uid": "00416625186ed9ca@ff-usd-calendar",
     "title": "🔴 FOMC Meeting Minutes",
     "start": "2026-12-30T19:00:00+00:00"
+  },
+  {
+    "uid": "f2ff328848846efb@ff-usd-calendar",
+    "title": "🟠 President Trump Speaks",
+    "start": "2027-01-02T14:00:00+00:00"
   }
 ]
